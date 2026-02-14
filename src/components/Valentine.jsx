@@ -2,10 +2,10 @@ import { useEffect, useRef, useState } from "react";
 import confetti from "canvas-confetti";
 
 const noMessages = [
-    "¿Ah? Vampiro 👀 ¿Ya le diste al \"No\"? Eso es ilegal",
+    "¿Ah? brujaa 🧙‍♀️ 👀 ¿Ya le diste al \"No\"? Eso es ilegal",
     "¡Guau! ¡Qué decisión tan atrevida! ¡Muy atrevida!",
     "¿Estás *seguro*? Porque mi corazón no me convence y mi violín imaginario acaba de empezar a tocar música triste 🎻",
-    "Isaaaa.🌊.. ese botón empieza a parecer sospechoso 😏",
+    "Brujaaa.🧙‍♀️.. ese botón empieza a parecer sospechoso 😏",
     "Vale, pero imagina decirle que no a *esta cara* 🥺",
     "Vampiro, esto se está poniendo awkward. . Solo di que sí de una vez... ¡Hasta mi futuro ficticio te está juzgando!",
     "En este punto, el botón del \"Sí\" me está poniendo colorado por tener esos ojos tan bonitos y el botón del \"No\" es solo decoración 😂",
@@ -14,12 +14,36 @@ const noMessages = [
 
 function generateValentineMessage(name = "You") {
     const openers = [
-        "Isaaa… 🌊 Hay algo que mi corazón ha estado tratando de confesarte desde hace un tiempo. En algún lugar entre nuestras conversaciones, tu risa y los pequeños momentos que compartimos… Creo que me enamoré de ti en silencio. No puedo explicar cuándo empezó ni cómo se hizo tan profundo… pero cada día contigo se siente como descubrir un nuevo color en la vida. Traes una calidez que hace que los momentos ordinarios se sientan especiales, y tu voz tiene esta hermosa magia que me llena de energía y una calma pacífica, casi celestial. Estar cerca de ti se siente seguro, real y raro… como una felicidad que nunca quiero perder… como una felicidad a la que quiero aferrarme para siempre en esta vida… No sé cómo te hará sentir esta confesión… tal vez sorprendido, tal vez inseguro, tal vez incluso abrumado… pero no podía seguir ocultando esos sentimientos tan honestos. Te has convertido en alguien increíblemente precioso para mí… y simplemente no quería arriesgarme a perder a un ángel tan increíble de mi vida sin decirte lo mucho que significas para mí.",
-        "Isaaa… 🌊 Hay algo que mi corazón ha estado tratando de confesarte desde hace un tiempo. En algún lugar entre nuestras conversaciones, tu risa y los pequeños momentos que compartimos… Creo que me enamoré de ti en silencio. No puedo explicar cuándo empezó ni cómo se hizo tan profundo… pero cada día contigo se siente como descubrir un nuevo color en la vida. Traes una calidez que hace que los momentos ordinarios se sientan especiales, y tu voz tiene esta hermosa magia que me llena de energía y una calma pacífica, casi celestial. Estar cerca de ti se siente seguro, real y raro… como una felicidad que nunca quiero perder… como una felicidad a la que quiero aferrarme para siempre en esta vida… No sé cómo te hará sentir esta confesión… tal vez sorprendido, tal vez inseguro, tal vez incluso abrumado… pero no podía seguir ocultando esos sentimientos tan honestos. Te has convertido en alguien increíblemente precioso para mí… y simplemente no quería arriesgarme a perder a un ángel tan increíble de mi vida sin decirte lo mucho que significas para mí..",
-        "Isaaa… 🌊 Hay algo que mi corazón ha estado tratando de confesarte desde hace un tiempo. En algún lugar entre nuestras conversaciones, tu risa y los pequeños momentos que compartimos… Creo que me enamoré de ti en silencio. No puedo explicar cuándo empezó ni cómo se hizo tan profundo… pero cada día contigo se siente como descubrir un nuevo color en la vida. Traes una calidez que hace que los momentos ordinarios se sientan especiales, y tu voz tiene esta hermosa magia que me llena de energía y una calma pacífica, casi celestial. Estar cerca de ti se siente seguro, real y raro… como una felicidad que nunca quiero perder… como una felicidad a la que quiero aferrarme para siempre en esta vida… No sé cómo te hará sentir esta confesión… tal vez sorprendido, tal vez inseguro, tal vez incluso abrumado… pero no podía seguir ocultando esos sentimientos tan honestos. Te has convertido en alguien increíblemente precioso para mí… y simplemente no quería arriesgarme a perder a un ángel tan increíble de mi vida sin decirte lo mucho que significas para mí.."
+       ` Bruja 🧙‍♀️,
+
+I’m starting to believe you secretly cast some dark romantic spell on my heart… because no matter how much time passes, it keeps finding its way back to you. And honestly… I don’t even want to break that spell. You make me feel special in a way that’s rare and real.
+
+You know I’ve always had strong feelings for you. There was a moment when I felt those feelings come back to me again, even if it was only for a few days… and losing that because of my own mistakes is something I truly regret. If I could go back and hold onto that moment longer, I would.
+
+Still, my heart never changed. A part of me keeps hoping that one day those feelings will return and stay with me forever in this life. I know you may never accept me the way I wish, and I respect whatever you feel… but I couldn’t keep this truth inside anymore.
+
+Even if years pass, a quiet part of my heart will keep waiting for you with the same honest love. Not to pressure you… just because what I feel is real, and you will always be someone incredibly special to me. ❤️.`,
+        `Bruja 🧙‍♀️,
+
+I’m starting to believe you secretly cast some dark romantic spell on my heart… because no matter how much time passes, it keeps finding its way back to you. And honestly… I don’t even want to break that spell. You make me feel special in a way that’s rare and real.
+
+You know I’ve always had strong feelings for you. There was a moment when I felt those feelings come back to me again, even if it was only for a few days… and losing that because of my own mistakes is something I truly regret. If I could go back and hold onto that moment longer, I would.
+
+Still, my heart never changed. A part of me keeps hoping that one day those feelings will return and stay with me forever in this life. I know you may never accept me the way I wish, and I respect whatever you feel… but I couldn’t keep this truth inside anymore.
+
+Even if years pass, a quiet part of my heart will keep waiting for you with the same honest love. Not to pressure you… just because what I feel is real, and you will always be someone incredibly special to me. ❤️..`,
+        `Bruja 🧙‍♀️,
+
+I’m starting to believe you secretly cast some dark romantic spell on my heart… because no matter how much time passes, it keeps finding its way back to you. And honestly… I don’t even want to break that spell. You make me feel special in a way that’s rare and real.
+
+You know I’ve always had strong feelings for you. There was a moment when I felt those feelings come back to me again, even if it was only for a few days… and losing that because of my own mistakes is something I truly regret. If I could go back and hold onto that moment longer, I would.
+
+Still, my heart never changed. A part of me keeps hoping that one day those feelings will return and stay with me forever in this life. I know you may never accept me the way I wish, and I respect whatever you feel… but I couldn’t keep this truth inside anymore.
+
+Even if years pass, a quiet part of my heart will keep waiting for you with the same honest love. Not to pressure you… just because what I feel is real, and you will always be someone incredibly special to me. ❤️..`
     ];
     const middles = [
-        `Every moment with ${name} feels warmer and more real.`,
+        `Every moment with feels warmer and more real.`,
         `You make ordinary days unforgettable.`,
         `Being around you feels like home.`
     ];
@@ -138,7 +162,7 @@ export default function Valentine() {
 
                     {step === "intro" && (
                         <div className="animate-pop">
-                            <h1 className="text-4xl font-extrabold mb-6">Hey Isaa 🌊</h1>
+                            <h1 className="text-4xl font-extrabold mb-6">Hey Bruja..🧙‍♀️..</h1>
                             <p className="mb-8 opacity-80">Big question loading…  por favor lávate la cara y activa tu lindo modo completamente despierto.  😄✨</p>
                             <button
                                 onClick={() => setStep("question")}
@@ -152,7 +176,7 @@ export default function Valentine() {
                     {step === "question" && (
                         <>
                             <h1 className="text-2xl font-extrabold mb-8">
-                                Isaa... 🌊 Tu voz me llena el corazón de dulces caries... y tus ojos me roban por completo. Así que... ¿quieres ser mi Valentín? ✨? 💖  
+                                Bruja… tus ojos parecen magia ancestral y tu voz un hechizo que jamás quiero romper. Si amarte significa estar encantado para siempre… entonces dime, ¿quieres ser mi Valentín? 🖤🌊? ✨? 💖  
                             </h1>
                             {noStage > 0 && (
                                 <p className="uppercase tracking-widest text-xs text-gray-400 mb-2">
